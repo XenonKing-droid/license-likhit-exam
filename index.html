@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ne">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#132650">
+  <title>मोटरसाइकल लाइसेन्स लिखित परीक्षा अभ्यास</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="questions.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">मुख्य सामग्रीमा जानुहोस्</a>
+  <header class="topbar">
+    <div class="shell top-inner">
+      <a class="brand" href="#home" data-action="home">
+        <span class="brand-mark" aria-hidden="true">क</span>
+        <span><strong>लिखित परीक्षा अभ्यास</strong><small>सवारी चालक अनुमतिपत्र</small></span>
+      </a>
+      <span class="class-label">वर्ग क / ट</span>
+    </div>
+  </header>
+  <div class="shell layout">
+    <nav class="sidebar" aria-label="मुख्य मेनु">
+      <a href="#home" data-action="home"><span aria-hidden="true">⌂</span> गृहपृष्ठ</a>
+      <a href="#mock" data-action="mock"><span aria-hidden="true">◷</span> नमुना परीक्षा</a>
+      <a href="#practice" data-action="practice"><span aria-hidden="true">◇</span> अभ्यास गर्नुहोस्</a>
+      <a href="#bank" data-action="bank"><span aria-hidden="true">▤</span> प्रश्न सङ्ग्रह</a>
+    </nav>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <dialog id="confirmation" aria-labelledby="dialog-title" aria-describedby="dialog-message">
+    <h2 id="dialog-title">पुष्टि गर्नुहोस्</h2>
+    <p id="dialog-message"></p>
+    <form method="dialog" class="actions">
+      <button class="button secondary" value="cancel" autofocus>रद्द गर्नुहोस्</button>
+      <button class="button primary" id="dialog-confirm" value="confirm">पुष्टि गर्नुहोस्</button>
+    </form>
+  </dialog>
+  <noscript><p class="shell">यो पृष्ठ चलाउन ब्राउजरमा जाभास्क्रिप्ट सक्रिय गर्नुहोस्।</p></noscript>
+</body>
+</html>
